@@ -1,0 +1,14 @@
+[project]
+name = "untrusted-tool-output-boundary-tags"
+version = "0.1.0"
+description = "Per-call nonce boundary tags for untrusted MCP tool output, with a structural containment checker."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp==2.3.0", "pyyaml==6.0.5"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "hypothesis==6.177.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
